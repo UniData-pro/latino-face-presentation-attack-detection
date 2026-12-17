@@ -1,0 +1,18 @@
+id_person,gender,age,ethnos,attack_number,attack_name,video,background,camera_position,view,paper,attributes,light,capture_device,demo_device
+237S,female,32,Latinos,1,People without attacks,130,Brick wall,On the right,Close,N/A,Wig No. 1.2,N/A,OPPO A18,N/A
+237S,female,32,Latinos,2.2,"2D mask, photo from real video without attributes, attributes are added later, on the table, the lower boundary of the camera is limited by the photo, cropped along the contour",245,Black photo background,Straight,Very close,Matte,Wig No. 1.1 + Hat No. 4.2,N/A,iPhone 14,N/A
+237S,female,32,Latinos,3.1,"2D mask on the table wrapped around a cylinder, real background",308,Blue fabric,Straight,Close,Glossy,Glasses No. 2.3,N/A,iPhone 14,N/A
+237S,female,32,Latinos,3.2,"2D mask on a person, eyes not cut out, photo from real video without attributes, attributes are added later, cropped along the contour, real background",391,Black photo background,Straight,Very close,Matte,Wig No. 1.1 + Hat No. 4.2,N/A,iPhone 14,N/A
+237S,female,32,Latinos,4.1,"2D mask worn by a real person, real background, attributes on the photo",467,Blue fabric,Straight,Very close,Matte,Glasses No. 2.3,N/A,iPhone 14,N/A
+237S,female,32,Latinos,5.2,"2D mask on a stand, real background, attributes printed on the photo",505,Black photo background,Straight,Very close,Matte,Wig No. 1.1 + Hat No. 4.2,N/A,iPhone 14,N/A
+237S,female,32,Latinos,6.1,"2D mask on a real person, real background, eyes cut out, without attributes",528,Black photo background,Straight,Close,Glossy,Without attributes,Warm,iPhone 14,N/A
+237S,female,32,Latinos,6.2,"2D mask on a stand, attributes printed on the photo (printed background)",578,Brick wall,Straight,Very close,Matte,Wig No. 1.1 + Glasses No. 2.3 + Hat No. 4.2,N/A,iPhone 14,N/A
+237S,female,32,Latinos,7.1,"2D mask on a real person, real background, eyes cut out, with attributes",602,Blue fabric,Straight,Close,Matte,Glasses No. 2.3,Warm,iPhone 14,N/A
+237S,female,32,Latinos,7.2,"2D mask on a stand, attributes printed on the photo (printed background) (second device)",623,Blue fabric,Straight,Very close,Glossy,Scarf No. 5.4,N/A,OPPO A18,N/A
+237S,female,32,Latinos,8.1,2D mask with voluminous face parts on a printed background,651,Blue fabric,Straight,Very close,Glossy,Without attributes,Cold,iPhone 14,N/A
+237S,female,32,Latinos,9.1,Replay of the person's video on a monitor,757,N/A,Straight,Very close,N/A,Wig No. 1.1 + Glasses No. 2.3,N/A,OPPO A18,"Monitor 27"" Acer"
+237S,female,32,Latinos,10.1,Replay of the person's video on a phone,844,Red fabric,Straight,Close,N/A,Wig No. 1.1 + Scarf No. 5.4,N/A,OPPO A18,iPhone 14
+237S,female,32,Latinos,11.1,Replay of the person's video on a tablet,890,Red fabric,Straight,Close,N/A,Wig No. 1.1 + Glasses No. 2.3 + Hat No. 4.2,N/A,iPhone 14,"Apple iPad 10.2"""
+237S,female,32,Latinos,12.1,Replay of the person's video on a laptop,1016,N/A,Straight,Close,N/A,Wig No. 1.1 + Glasses No. 2.3 + Hood No. 6.2,N/A,OPPO A18,Frbby V16 Pro
+237S,female,32,Latinos,8.2,Silicone mask,1055,Blue fabric,At eye level,Close,N/A,Wig No. 1.2 + Hat No. 4.2,N/A,iPhone 14,N/A
+237S,female,32,Latinos,9.2,Silicone mask (second device),1185,Blue fabric,Above,Close,N/A,Wig No. 1.1 + Glasses No. 2.3 + Hood No. 6.2,N/A,OPPO A18,N/A
